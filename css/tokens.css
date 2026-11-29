@@ -1,0 +1,127 @@
+/* ==========================================================================
+   PixelPal — Living Pixel Hardware Design Tokens
+   Palette derived directly from the PixelPal 3D Mascot (Visor Cyan, Mint,
+   Ceramic White, Carbon Obsidian, Pixel Gold & Coral — Zero Violet Slop)
+   ========================================================================== */
+
+:root,
+[data-theme="dark"] {
+  --bg-canvas: #070B11;
+  --bg-subtle: #0C121B;
+  --bg-surface: #101824;
+  --bg-surface-elevated: #162131;
+  --bg-surface-hover: #1C2A3E;
+  --bg-header: rgba(7, 11, 17, 0.84);
+
+  /* Tinted Slate-Cyan Hairlines (Never dead neutral gray) */
+  --border-subtle: rgba(138, 180, 214, 0.12);
+  --border-default: rgba(138, 180, 214, 0.2);
+  --border-strong: rgba(44, 232, 245, 0.42);
+
+  /* Typography Contrast >= 4.5:1 verified */
+  --text-primary: #F2F7FA;
+  --text-secondary: #9BB2C7;
+  --text-muted: #7C95AC;
+  --text-on-accent: #041318;
+
+  /* Mascot Signature Accents */
+  --cyan: #2CE8F5;
+  --cyan-hover: #67F0FA;
+  --cyan-soft: rgba(44, 232, 245, 0.13);
+  --mint: #4FD1C5;
+  --mint-soft: rgba(79, 209, 197, 0.14);
+  --gold: #FBBF24;
+  --gold-soft: rgba(251, 191, 36, 0.14);
+  --coral: #FF5A67;
+  --coral-soft: rgba(255, 90, 103, 0.15);
+  --emerald: #2EE59D;
+
+  /* Tactile Controls */
+  --btn-primary-bg: #2CE8F5;
+  --btn-primary-fg: #041318;
+  --btn-primary-shadow: #0E9AA6;
+
+  --btn-secondary-bg: #131D2B;
+  --btn-secondary-fg: #F2F7FA;
+  --btn-secondary-shadow: #080D15;
+
+  /* Pixel Grid & Depth */
+  --pixel-dot: rgba(44, 232, 245, 0.06);
+  --shadow-soft: 0 14px 36px rgba(2, 6, 12, 0.48);
+  --shadow-deep: 0 28px 72px rgba(2, 6, 12, 0.68);
+}
+
+[data-theme="light"] {
+  --bg-canvas: #F3F8FA;
+  --bg-subtle: #E7F0F5;
+  --bg-surface: #FFFFFF;
+  --bg-surface-elevated: #EDF5F8;
+  --bg-surface-hover: #E1EDF3;
+  --bg-header: rgba(243, 248, 250, 0.86);
+
+  --border-subtle: rgba(12, 32, 52, 0.1);
+  --border-default: rgba(12, 32, 52, 0.16);
+  --border-strong: rgba(0, 125, 140, 0.42);
+
+  /* Typography Contrast >= 4.5:1 verified */
+  --text-primary: #0A1522;
+  --text-secondary: #395066;
+  --text-muted: #526B82;
+  --text-on-accent: #FFFFFF;
+
+  --cyan: #007A8C;
+  --cyan-hover: #006270;
+  --cyan-soft: rgba(0, 122, 140, 0.1);
+  --mint: #0D8A7B;
+  --mint-soft: rgba(13, 138, 123, 0.1);
+  --gold: #B45309;
+  --gold-soft: rgba(180, 83, 9, 0.1);
+  --coral: #D92D3E;
+  --coral-soft: rgba(217, 45, 62, 0.1);
+  --emerald: #0E8A58;
+
+  --btn-primary-bg: #0A1522;
+  --btn-primary-fg: #FFFFFF;
+  --btn-primary-shadow: #25384E;
+
+  --btn-secondary-bg: #FFFFFF;
+  --btn-secondary-fg: #0A1522;
+  --btn-secondary-shadow: #CBD8E2;
+
+  --pixel-dot: rgba(10, 21, 34, 0.05);
+  --shadow-soft: 0 14px 34px rgba(10, 25, 44, 0.08);
+  --shadow-deep: 0 28px 64px rgba(10, 25, 44, 0.15);
+}
+
+:root {
+  --font-display: 'Bricolage Grotesque', 'Archivo', sans-serif;
+  --font-body: 'Archivo', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-pixel: 'Silkscreen', monospace;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Consolas, monospace;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-20: 80px;
+  --space-24: 96px;
+  --space-28: 112px;
+
+  --radius-xs: 6px;
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-xl: 32px;
+
+  --wrap-max: 1180px;
+  --nav-h: 72px;
+
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-snappy: cubic-bezier(0.22, 1, 0.36, 1);
+}

@@ -1,0 +1,1064 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-type="software">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="page-type" content="software" />
+  <meta name="site-kind" content="software" />
+  <title>PixelPal — Wireless Stream Deck &amp; Pixel Companion for Windows &amp; Android</title>
+  <meta
+    name="description"
+    content="Turn your Android phone or tablet into a tactile wireless Stream Deck and interactive PixelPal desk companion for Windows over local Wi-Fi in 1.1ms."
+  />
+  <meta name="theme-color" content="#070B11" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="PixelPal — Wireless Stream Deck &amp; Pixel Desk Companion" />
+  <meta
+    property="og:description"
+    content="7 native PC action types, dual-trigger hold keys, chiptune &amp; switch acoustics, and an interactive desk robot—100% local over Wi-Fi."
+  />
+  <meta property="og:image" content="assets/mascot-scene.jpg" />
+
+  <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
+  <link rel="apple-touch-icon" href="assets/logo.png" />
+
+  <!-- Distinctive Font System: Bricolage Grotesque (Display) + Archivo (Body) + Silkscreen (Pixel) + IBM Plex Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Bricolage+Grotesque:wght@600;700;800&family=IBM+Plex+Mono:wght@500;600&family=Silkscreen:wght@400;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "PixelPal",
+    "operatingSystem": "Windows 10/11, Android",
+    "applicationCategory": "UtilitiesApplication",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "INR"
+    },
+    "downloadUrl": "https://github.com/leo-devstudio/PixelPal-releases/releases/latest/download/PixelPal-Setup-v1.0.11.exe"
+  }
+  </script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Stepped Pixel Scroll Progress Bar -->
+  <div class="pixel-scroll-rail" aria-hidden="true">
+    <div id="pixel-scroll-bar" class="pixel-scroll-bar"></div>
+  </div>
+
+  <!-- Sticky Navigation -->
+  <header class="site-header">
+    <div class="wrap nav-row">
+      <a href="#" class="brand" aria-label="PixelPal Home">
+        <img src="assets/logo.png" alt="" width="36" height="36" class="brand-mark" />
+        <span>PixelPal</span>
+      </a>
+
+      <nav aria-label="Primary">
+        <ul class="nav-links">
+          <li><a href="#companion">Meet PixelPal</a></li>
+          <li><a href="#setup">How It Pairs</a></li>
+          <li><a href="#playground">Interactive Lab</a></li>
+          <li><a href="#pricing">Free vs Pro</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-controls">
+        <button
+          type="button"
+          id="theme-toggle-btn"
+          class="icon-control"
+          aria-label="Switch to light mode"
+          title="Toggle Dark / Ceramic Light theme"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" style="display:none;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+
+        <a href="#download" class="btn btn--primary btn--sm nav-cta-desktop">
+          <span class="btn-face">Download Free</span>
+        </a>
+
+        <button
+          type="button"
+          id="mobile-menu-toggle"
+          class="icon-control mobile-menu-toggle"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-menu" class="mobile-menu">
+      <ul>
+        <li><a href="#companion">Meet PixelPal</a></li>
+        <li><a href="#setup">How It Pairs</a></li>
+        <li><a href="#playground">Interactive Lab</a></li>
+        <li><a href="#pricing">Free vs Pro</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+      <a href="#download" class="btn btn--primary" style="width: 100%;">
+        <span class="btn-face">Get Windows &amp; Android Apps</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- =====================================================================
+         SCREEN 1: HERO — Copy + Live Pixel Matrix Canvas + Mascot + 3D Deck
+         ===================================================================== -->
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <div class="pixel-status-chip">
+            <span class="pixel-blink-led" aria-hidden="true"></span>
+            <span>LOCAL WI-FI DECK · 1.1MS RESPONSE</span>
+          </div>
+
+          <h1>Turn your Android phone into a tactile PC Stream Deck.</h1>
+
+          <p class="hero-lead">
+            Fire multi-step macros, mute Discord, switch OBS cameras, and keep an expressive robot companion on your desk—directly over local Wi-Fi with zero accounts or subscriptions.
+          </p>
+
+          <div class="hero-cta-row">
+            <a
+              href="https://github.com/leo-devstudio/PixelPal-releases/releases/latest/download/PixelPal-Setup-v1.0.11.exe"
+              class="btn btn--primary btn--lg"
+            >
+              <span class="btn-face">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M3 5.3v6.05h7.25V4.25L3 5.3zm0 13.4 7.25 1.05v-7.1H3v6.05zm8.15 1.18L21 21.3v-8.65h-9.85v7.23zm0-15.76v7.23H21V2.7l-9.85 1.42z"></path>
+                </svg>
+                <span>Download for Windows</span>
+                <span class="btn-tag tabular">v1.0.11</span>
+              </span>
+            </a>
+
+            <a
+              href="https://play.google.com/store/apps/details?id=com.pixelpal.android"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn--secondary btn--lg"
+            >
+              <span class="btn-face">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M3.61 1.814 13.793 12 3.61 22.186a1.1 1.1 0 0 1-.61-.986V2.8c0-.424.24-.803.61-.986zm10.89 10.893 2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.198 2.807 1.626a1.1 1.1 0 0 1 0 1.93l-2.808 1.626L15.206 12l2.492-2.491zM5.864 2.658l10.937 6.333-2.302 2.302-8.635-8.635z"></path>
+                </svg>
+                <span>Get Android App</span>
+              </span>
+            </a>
+
+            <button
+              type="button"
+              id="open-qr-btn"
+              class="btn btn--secondary btn--lg qr-btn"
+              aria-label="Scan QR code for Google Play"
+              title="Scan QR code to install on Android"
+            >
+              <span class="btn-face">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="3" width="7" height="7" rx="1"></rect>
+                  <rect x="14" y="3" width="7" height="7" rx="1"></rect>
+                  <rect x="3" y="14" width="7" height="7" rx="1"></rect>
+                  <path d="M14 14h3v3h-3zM18 18h3v3h-3zM14 19h2M19 14v2"></path>
+                </svg>
+              </span>
+            </button>
+          </div>
+
+          <div class="hero-facts tabular">
+            <span><strong>1x1–8x8</strong> custom grids</span>
+            <span><strong>0</strong> cloud relays</span>
+            <span><strong>Free</strong> core deck forever</span>
+          </div>
+        </div>
+
+        <!-- Interactive Pixel-Matrix + Mascot + Playable Hardware Stage -->
+        <div id="hero-stage" class="hero-stage" aria-label="Interactive PixelPal Deck Simulator">
+          <canvas id="hero-pixel-canvas" aria-hidden="true"></canvas>
+          <div id="pixel-burst-layer" aria-hidden="true"></div>
+
+          <div class="stage-top-bar">
+            <div class="stage-tabs" role="tablist" aria-label="Switch live phone screen">
+              <button type="button" role="tab" class="stage-tab" aria-selected="true" data-mode="deck">
+                DECK GRID
+              </button>
+              <button type="button" role="tab" class="stage-tab" aria-selected="false" data-mode="buddy">
+                PIXELPAL BOT
+              </button>
+              <button type="button" role="tab" class="stage-tab" aria-selected="false" data-mode="clock">
+                LED CLOCK
+              </button>
+            </div>
+
+            <button type="button" id="stage-sound-btn" class="sound-pill" aria-pressed="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+                <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+              </svg>
+              <span id="stage-sound-text">SFX: ON</span>
+            </button>
+          </div>
+
+          <!-- Mascot Co-Pilot Strip -->
+          <div class="mascot-copilot-bar">
+            <button
+              type="button"
+              id="mascot-avatar-btn"
+              class="mascot-avatar-btn"
+              aria-label="Poke PixelPal mascot for pixel confetti"
+            >
+              <img
+                src="assets/mascot.png"
+                alt="PixelPal robot mascot waving"
+                width="72"
+                height="82"
+                class="mascot-hero-img"
+              />
+            </button>
+            <div class="mascot-dialogue-box">
+              <div class="mascot-speech-header">
+                <span class="mascot-name-tag">PIXELPAL CO-PILOT</span>
+                <span class="mascot-poke-hint">[Click bot or press keys]</span>
+              </div>
+              <div id="mascot-speech-text" class="mascot-speech-text" aria-live="polite">
+                TAP OR HOLD ANY KEY BELOW TO TEST ME!
+              </div>
+            </div>
+          </div>
+
+          <!-- Playable Phone Screen -->
+          <div id="hero-deck-screen" class="deck-screen">
+              <!-- Tab 1: 4x2 Tactile Keycap Deck -->
+              <div id="stage-panel-deck" class="stage-panel is-active" role="tabpanel">
+                <div class="keycap-grid">
+                  <!-- Key 1 -->
+                  <button
+                    type="button"
+                    class="keycap"
+                    style="--key-color: #FF5A67;"
+                    data-toggle="mic"
+                    data-hold="discord.deafen()"
+                    data-hold-speech="DISCORD AUDIO DEAFENED!"
+                  >
+                    <span class="keycap-well" aria-hidden="true"></span>
+                    <span class="keycap-top">
+                      <span class="keycap-hold-dot" title="Hold 500ms supported" aria-hidden="true"></span>
+                      <span class="keycap-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"></path>
+                          <path d="M19 10v2a7 7 0 0 1-14 0v-2M12 19v3"></path>
+                        </svg>
+                      </span>
+                      <span class="keycap-title">Mute Mic</span>
+                      <span class="keycap-meta">LIVE</span>
+                      <span class="keycap-charge" aria-hidden="true"><span class="keycap-charge-fill"></span></span>
+                    </span>
+                  </button>
+
+                  <!-- Key 2 -->
+                  <button
+                    type="button"
+                    class="keycap"
+                    style="--key-color: #2CE8F5;"
+                    data-toggle="obs"
+                    data-hold="obs.toggle_record()"
+                    data-hold-speech="OBS RECORDING STARTED!"
+                  >
+                    <span class="keycap-well" aria-hidden="true"></span>
+                    <span class="keycap-top">
+                      <span class="keycap-hold-dot" aria-hidden="true"></span>
+                      <span class="keycap-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="m22 8-6 4 6 4V8Z"></path>
+                          <rect x="2" y="6" width="14" height="12" rx="2"></rect>
+                        </svg>
+                      </span>
+                      <span class="keycap-title">OBS Scene</span>
+                      <span class="keycap-meta">CAM 1</span>
+                      <span class="keycap-charge" aria-hidden="true"><span class="keycap-charge-fill"></span></span>
+                    </span>
+                  </button>
+
+                  <!-- Key 3 -->
+                  <button
+                    type="button"
+                    class="keycap"
+                    style="--key-color: #2EE59D;"
+                    data-tap="media.play_pause()"
+                    data-speech="SPOTIFY PLAY / PAUSE!"
+                    data-hold="media.mute_volume()"
+                    data-hold-speech="SYSTEM AUDIO MUTED!"
+                  >
+                    <span class="keycap-well" aria-hidden="true"></span>
+                    <span class="keycap-top">
+                      <span class="keycap-hold-dot" aria-hidden="true"></span>
+                      <span class="keycap-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                          <polygon points="6 4 20 12 6 20 6 4"></polygon>
+                        </svg>
+                      </span>
+                      <span class="keycap-title">Play Track</span>
+                      <span class="keycap-meta">MEDIA</span>
+                      <span class="keycap-charge" aria-hidden="true"><span class="keycap-charge-fill"></span></span>
+                    </span>
+                  </button>
+
+                  <!-- Key 4: PTT -->
+                  <button
+                    type="button"
+                    class="keycap"
+                    style="--key-color: #4FD1C5;"
+                    data-ptt="true"
+                  >
+                    <span class="keycap-well" aria-hidden="true"></span>
+                    <span class="keycap-top">
+                      <span class="keycap-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="M2 10v3M6 6v11M10 3v18M14 8v7M18 5v13M22 10v3"></path>
+                        </svg>
+                      </span>
+                      <span class="keycap-title">Push Talk</span>
+                      <span class="keycap-meta">HOLD PTT</span>
+                    </span>
+                  </button>
+
+                  <!-- Key 5 -->
+                  <button
+                    type="button"
+                    class="keycap"
+                    style="--key-color: #67F0FA;"
+                    data-tap="launch_app('code.exe')"
+                    data-speech="LAUNCHING VS CODE ON PC!"
+                    data-hold="launch_app('wt.exe')"
+                    data-hold-speech="OPENED WINDOWS TERMINAL!"
+                  >
+                    <span class="keycap-well" aria-hidden="true"></span>
+                    <span class="keycap-top">
+                      <span class="keycap-hold-dot" aria-hidden="true"></span>
+                      <span class="keycap-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                          <polyline points="16 18 22 12 16 6"></polyline>
+                          <polyline points="8 6 2 12 8 18"></polyline>
+                        </svg>
+                      </span>
+                      <span class="keycap-title">VS Code</span>
+                      <span class="keycap-meta">APP</span>
+                      <span class="keycap-charge" aria-hidden="true"><span class="keycap-charge-fill"></span></span>
+                    </span>
+                  </button>
+
+                  <!-- Key 6 -->
+                  <button
+                    type="button"
+                    class="keycap"
+                    style="--key-color: #FBBF24;"
+                    data-tap="shortcut('Win+Shift+S')"
+                    data-speech="SNIP SCREENSHOT TRIGGERED!"
+                    data-hold="shortcut('Alt+F9')"
+                    data-hold-speech="SAVED INSTANT REPLAY CLIP!"
+                  >
+                    <span class="keycap-well" aria-hidden="true"></span>
+                    <span class="keycap-top">
+                      <span class="keycap-hold-dot" aria-hidden="true"></span>
+                      <span class="keycap-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"></path>
+                          <circle cx="12" cy="13" r="3"></circle>
+                        </svg>
+                      </span>
+                      <span class="keycap-title">Snip Clip</span>
+                      <span class="keycap-meta">HOTKEY</span>
+                      <span class="keycap-charge" aria-hidden="true"><span class="keycap-charge-fill"></span></span>
+                    </span>
+                  </button>
+
+                  <!-- Key 7 -->
+                  <button
+                    type="button"
+                    class="keycap"
+                    style="--key-color: #FF8A65;"
+                    data-tap="macro.run('Go_Live_3_Steps')"
+                    data-speech="3-STEP STREAM MACRO FIRED!"
+                    data-hold="macro.run('End_Stream')"
+                    data-hold-speech="ENDING STREAM & SAVING VOD!"
+                  >
+                    <span class="keycap-well" aria-hidden="true"></span>
+                    <span class="keycap-top">
+                      <span class="keycap-hold-dot" aria-hidden="true"></span>
+                      <span class="keycap-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"></path>
+                        </svg>
+                      </span>
+                      <span class="keycap-title">Go Live</span>
+                      <span class="keycap-meta">MACRO</span>
+                      <span class="keycap-charge" aria-hidden="true"><span class="keycap-charge-fill"></span></span>
+                    </span>
+                  </button>
+
+                  <!-- Key 8 -->
+                  <button
+                    type="button"
+                    class="keycap"
+                    style="--key-color: #4FD1C5;"
+                    data-tap='chat.send("GG! Thanks for watching")'
+                    data-speech='TYPED "GG!" + ENTER IN CHAT!'
+                  >
+                    <span class="keycap-well" aria-hidden="true"></span>
+                    <span class="keycap-top">
+                      <span class="keycap-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                        </svg>
+                      </span>
+                      <span class="keycap-title">GG Chat</span>
+                      <span class="keycap-meta">TEXT</span>
+                    </span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Tab 2: Interactive 3D Mascot Desk Buddy -->
+              <div id="stage-panel-buddy" class="stage-panel" role="tabpanel">
+                <div class="buddy-panel-wrap">
+                  <div class="buddy-spotlight">
+                    <img id="buddy-panel-img" src="assets/mascot.png" alt="PixelPal Desk Companion Robot" width="150" height="184" />
+                  </div>
+                  <div class="buddy-controls">
+                    <div id="buddy-status-readout" class="buddy-status-readout">MOOD: HAPPY CO-PILOT</div>
+                    <p>
+                      Dock your phone between sessions—PixelPal blinks, glances around your desk, and reacts with 35+ animated expressions.
+                    </p>
+                    <div class="buddy-mood-grid">
+                      <button type="button" class="mood-chip is-active" data-status="MOOD: HAPPY CO-PILOT" data-scale="scale(1)">HAPPY</button>
+                      <button type="button" class="mood-chip" data-status="MOOD: HEART EYES!" data-scale="scale(1.05) rotate(-3deg)">LOVE</button>
+                      <button type="button" class="mood-chip" data-status="MOOD: HYPE PARTY!" data-scale="scale(1.06) rotate(3deg)">HYPE</button>
+                      <button type="button" class="mood-chip" data-status="MOOD: ZEN STANDBY" data-scale="scale(0.98)">ZEN</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Tab 3: Retro Pixel LED Clock -->
+              <div id="stage-panel-clock" class="stage-panel" role="tabpanel">
+                <div class="pixel-clock-panel">
+                  <div id="pixel-clock-digits" class="pixel-clock-digits tabular">12:45:00</div>
+                  <div class="pixel-clock-sub tabular">
+                    <span id="pixel-clock-date">SAT, NOV 28</span>
+                    <span>24°C CLEAR</span>
+                    <span>KEEP-AWAKE ON</span>
+                  </div>
+                </div>
+              </div>
+          </div>
+
+          <!-- Connected Windows Companion Telemetry -->
+          <div class="stage-telemetry tabular">
+            <span class="telemetry-host">WINDOWS HOST · ws://192.168.1.42:53535</span>
+            <span id="telemetry-cmd" class="telemetry-cmd">ready_for_input()</span>
+            <span id="telemetry-ping" class="telemetry-ping">1.1 ms</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SCREEN 2 (DEALT SCROLL MOMENT 1): Scroll-Scrubbed Pixel-to-HD Companion
+         ===================================================================== -->
+    <section id="companion" class="depixel-section">
+      <div class="wrap depixel-layout">
+        <div class="depixel-copy">
+          <h2>More than a macro pad—meet your desk's digital best friend.</h2>
+          <p>
+            Most companion apps turn your phone into a cold spreadsheet of buttons. PixelPal pairs precision Windows automation with an expressive robot companion, retro weather clocks, and custom pixel GIFs that keep your desk alive even when your hands are on the mouse.
+          </p>
+
+          <div class="pixel-scrubber-card">
+            <div class="scrubber-top">
+              <span>SCROLL OR DRAG PIXEL MATRIX</span>
+              <span id="scrubber-val" class="scrubber-val tabular">28PX · PIXEL MATRIX</span>
+            </div>
+            <input
+              type="range"
+              id="pixel-range"
+              class="pixel-range"
+              min="1"
+              max="36"
+              step="1"
+              value="28"
+              aria-label="Adjust pixelation resolution"
+            />
+          </div>
+        </div>
+
+        <div class="depixel-frame">
+          <canvas id="depixel-canvas" width="1024" height="571" aria-label="PixelPal 3D Mascot and Mobile App Showcase"></canvas>
+          <span id="depixel-hud-badge" class="depixel-hud-badge tabular">28PX · PIXEL MATRIX</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SCREEN 3 (DEALT SCROLL MOMENT 2): Scroll-Pinned 3-Chapter Pairing Flow
+         ===================================================================== -->
+    <section id="setup" class="chapters-section">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Paired from pocket to PC in under sixty seconds.</h2>
+          <p>
+            Scroll through the handshake: zero cloud accounts, zero port-forwarding, and automatic reconnection every time you sit down at your desk.
+          </p>
+        </div>
+
+        <div class="chapters-grid">
+          <div class="chapter-steps">
+            <article class="chapter-item is-current" data-step="1">
+              <span class="chapter-tag">STEP 01 // INSTALL</span>
+              <h3>Run the lightweight Windows tray companion</h3>
+              <p>
+                Install <code>PixelPal-Setup-v1.0.11.exe</code> on Windows 10 or 11 and grab the Android app on Google Play. The desktop host sits quietly in your system tray using almost zero CPU.
+              </p>
+            </article>
+
+            <article class="chapter-item" data-step="2">
+              <span class="chapter-tag">STEP 02 // SCAN OR PIN</span>
+              <h3>Auto-discover over UDP or scan the QR code</h3>
+              <p>
+                PixelPal broadcasts locally on UDP port <code>53537</code>. Point your camera at the desktop QR code or enter the 4-digit PIN once—your phone remembers your PC automatically.
+              </p>
+            </article>
+
+            <article class="chapter-item" data-step="3">
+              <span class="chapter-tag">STEP 03 // LIVE SYNC</span>
+              <h3>Edit on Windows, trigger in 1.1 milliseconds</h3>
+              <p>
+                Build grids up to <code>8x8</code>, record keyboard shortcuts, and pick themes on your monitor. Every change streams instantly over local WebSockets to your phone.
+              </p>
+            </article>
+          </div>
+
+          <!-- Sticky Hardware Stage that Morphs on Scroll -->
+          <div class="chapters-sticky-stage" aria-live="polite">
+            <!-- Step 1 Visual -->
+            <div id="sticky-step-1" class="sticky-screen-view is-active">
+              <img src="assets/mascot.png" alt="PixelPal mascot booting desktop server" width="132" height="162" class="boot-mascot-img" />
+              <div class="pixel-boot-bar" aria-hidden="true">
+                <div class="pixel-boot-fill"></div>
+              </div>
+              <div style="font-family: var(--font-pixel); font-size: 0.78rem; color: #2CE8F5;">
+                PIXELPAL.EXE · LISTENING ON :53535
+              </div>
+            </div>
+
+            <!-- Step 2 Visual -->
+            <div id="sticky-step-2" class="sticky-screen-view">
+              <div class="qr-scan-box">
+                <div class="qr-scan-laser" aria-hidden="true"></div>
+                <img src="assets/playstore-qr.svg" alt="Pairing QR code preview" width="128" height="128" />
+              </div>
+              <div class="pin-digits-row" aria-label="Example 4-digit pairing PIN 4829">
+                <span class="pin-digit">4</span>
+                <span class="pin-digit">8</span>
+                <span class="pin-digit">2</span>
+                <span class="pin-digit">9</span>
+              </div>
+              <div style="font-family: var(--font-pixel); font-size: 0.75rem; color: #2EE59D;">
+                UDP BEACON FOUND · DEVICE LINKED
+              </div>
+            </div>
+
+            <!-- Step 3 Visual -->
+            <div id="sticky-step-3" class="sticky-screen-view">
+              <div class="lan-diagram">
+                <div class="lan-node">
+                  <div class="lan-node-title">ANDROID</div>
+                  <div class="lan-node-sub">Tap / Hold</div>
+                </div>
+                <div class="lan-wire" aria-hidden="true"><div class="lan-packet"></div></div>
+                <div class="lan-node">
+                  <div class="lan-node-title">LOCAL WI-FI</div>
+                  <div class="lan-node-sub">ws://53535</div>
+                </div>
+                <div class="lan-wire" aria-hidden="true"><div class="lan-packet"></div></div>
+                <div class="lan-node">
+                  <div class="lan-node-title">WINDOWS PC</div>
+                  <div class="lan-node-sub">1.1 ms Exec</div>
+                </div>
+              </div>
+              <div style="font-family: var(--font-pixel); font-size: 0.76rem; color: #4FD1C5;">
+                ZERO INTERNET NEEDED · ZERO TELEMETRY
+              </div>
+            </div>
+
+            <div class="sticky-stage-footer tabular">
+              <span id="sticky-stage-label">STAGE 01 // WINDOWS TRAY HOST READY</span>
+              <span>OFFLINE-FIRST LAN</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SCREEN 4: INTERACTIVE CAPABILITIES PLAYGROUND
+         ===================================================================== -->
+    <section id="playground" class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Test-drive every hardware capability right here.</h2>
+          <p>
+            Click through all seven native Windows actions, test dual-trigger hold physics, sample the 8-bit acoustic synth, and re-skin your battlestation.
+          </p>
+        </div>
+
+        <div class="playground-grid">
+          <!-- Module 1: 7 Native Action Types -->
+          <article class="play-panel span-7 pixel-reveal">
+            <div>
+              <h3>Seven native PC actions on one grid</h3>
+              <p>
+                Combine app launchers, recorded hotkeys, multi-step macros, push-to-talk, OS camera/mic toggles, media controls, and chat text on any screen from <code>1x1</code> to <code>8x8</code>.
+              </p>
+            </div>
+
+            <div class="action-pills" role="group" aria-label="Select an action type to inspect">
+              <button type="button" class="action-pill is-active" data-action="launch">LAUNCH APP</button>
+              <button type="button" class="action-pill" data-action="hotkey">HOTKEY</button>
+              <button type="button" class="action-pill" data-action="macro">MACRO</button>
+              <button type="button" class="action-pill" data-action="ptt">PUSH-TO-TALK</button>
+              <button type="button" class="action-pill" data-action="stream">OBS / CALLS</button>
+              <button type="button" class="action-pill" data-action="media">MEDIA</button>
+              <button type="button" class="action-pill" data-action="text">CHAT TEXT</button>
+            </div>
+
+            <div class="pixel-terminal">
+              <div style="max-width: 42ch;">
+                <div id="terminal-title" class="terminal-title">LAUNCH APPLICATION</div>
+                <div id="terminal-desc" class="terminal-desc">
+                  Start OBS Studio, Discord, Spotify, VS Code, Chrome, or any custom .exe path.
+                </div>
+              </div>
+              <span id="terminal-payload" class="terminal-payload">launch_app -&gt; obs64.exe</span>
+            </div>
+          </article>
+
+          <!-- Module 2: Giant 3D Mechanical Keycap Tap vs Hold Lab -->
+          <article class="play-panel span-5 pixel-reveal">
+            <div>
+              <h3>Tap + Hold dual-trigger physics</h3>
+              <p>
+                Every button holds two actions: tap for instant fire, or hold (`200ms–2000ms` configurable) for a secondary command. Press and hold the keycap:
+              </p>
+            </div>
+
+            <div class="giant-key-lab">
+              <button type="button" id="giant-keycap" class="giant-keycap" aria-label="Test tap versus 500 millisecond hold">
+                <span class="giant-keycap-face">
+                  <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"></path>
+                    <path d="M19 10v2a7 7 0 0 1-14 0v-2M12 19v3"></path>
+                  </svg>
+                  <span>PRESS ME</span>
+                </span>
+              </button>
+
+              <div class="lab-readout">
+                <div id="lab-status" class="lab-status" aria-live="polite">TAP OR HOLD 500MS</div>
+                <div class="lab-meter" aria-hidden="true">
+                  <div class="lab-meter-fill"></div>
+                </div>
+                <span style="font-family: var(--font-mono); font-size: 0.82rem; color: var(--text-muted);">
+                  Tap = Mute · Hold = Deafen
+                </span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Module 3: 8-Bit & Tactile Sound Synth -->
+          <article class="play-panel span-6 pixel-reveal">
+            <div>
+              <h3>Haptics &amp; 7 acoustic click profiles</h3>
+              <p>
+                Touch glass shouldn't feel numb. Native haptics pair with synthesized switch clicks and retro 8-bit chiptunes—tap a pad to listen:
+              </p>
+            </div>
+
+            <div class="synth-eq-bars" aria-hidden="true">
+              <span class="eq-bar" style="height:25%"></span>
+              <span class="eq-bar" style="height:45%"></span>
+              <span class="eq-bar" style="height:30%"></span>
+              <span class="eq-bar" style="height:60%"></span>
+              <span class="eq-bar" style="height:35%"></span>
+              <span class="eq-bar" style="height:50%"></span>
+              <span class="eq-bar" style="height:25%"></span>
+              <span class="eq-bar" style="height:65%"></span>
+              <span class="eq-bar" style="height:40%"></span>
+              <span class="eq-bar" style="height:30%"></span>
+              <span class="eq-bar" style="height:55%"></span>
+              <span class="eq-bar" style="height:20%"></span>
+            </div>
+
+            <div class="synth-pad-grid" role="group" aria-label="Sample click tunes">
+              <button type="button" class="synth-pad" data-tune="mechanical">
+                <span>MECH SWITCH</span>
+                <span>▶</span>
+              </button>
+              <button type="button" class="synth-pad" data-tune="arcade">
+                <span>8-BIT ARCADE</span>
+                <span>▶</span>
+              </button>
+              <button type="button" class="synth-pad" data-tune="bubble">
+                <span>BUBBLE POP</span>
+                <span>▶</span>
+              </button>
+              <button type="button" class="synth-pad" data-tune="mascot">
+                <span>MASCOT CHIRP</span>
+                <span>▶</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Module 4: 13 Battlestation Themes -->
+          <article class="play-panel span-6 pixel-reveal">
+            <div>
+              <h3>Thirteen battlestation themes &amp; GIFs</h3>
+              <p>
+                Pick stealth obsidian finishes, synthwave gradients, or upload custom wallpapers and animated pixel GIFs. Click a swatch—it updates the Hero phone too:
+              </p>
+            </div>
+
+            <div class="swatch-bar" role="group" aria-label="Preview PixelPal deck themes">
+              <button type="button" class="swatch-dot" aria-label="Carbon Minimal" aria-pressed="false" style="background:#070B12;" data-name="CARBON MINIMAL" data-bg="#070B12"></button>
+              <button type="button" class="swatch-dot" aria-label="Aurora Glow" aria-pressed="true" style="background:linear-gradient(135deg,#04382B,#0F2942);" data-name="AURORA GLOW" data-bg="linear-gradient(135deg, #021a14 0%, #064e3b 45%, #0c243c 100%)"></button>
+              <button type="button" class="swatch-dot" aria-label="Ocean Depths" aria-pressed="false" style="background:linear-gradient(135deg,#071e3d,#0284c7);" data-name="OCEAN DEPTHS" data-bg="linear-gradient(135deg, #030b1e 0%, #071e3d 55%, #035388 100%)"></button>
+              <button type="button" class="swatch-dot" aria-label="Crimson Void" aria-pressed="false" style="background:linear-gradient(135deg,#2a030a,#7f1d1d);" data-name="CRIMSON VOID" data-bg="linear-gradient(135deg, #150004 0%, #38040e 55%, #680b1e 100%)"></button>
+              <button type="button" class="swatch-dot" aria-label="Obsidian Gold" aria-pressed="false" style="background:linear-gradient(135deg,#171510,#856218);" data-name="OBSIDIAN GOLD" data-bg="linear-gradient(135deg, #0a0a0c 0%, #1d1911 55%, #3b3018 100%)"></button>
+              <button type="button" class="swatch-dot" aria-label="Matrix Code" aria-pressed="false" style="background:linear-gradient(135deg,#021408,#065f46);" data-name="MATRIX CODE" data-bg="linear-gradient(160deg, #020b05 0%, #031c0c 55%, #053818 100%)"></button>
+            </div>
+
+            <div id="theme-live-card" class="theme-live-card">
+              <span id="theme-live-label" class="theme-live-label">AURORA GLOW</span>
+              <div class="theme-mini-keys" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SCREEN 5: HONEST LICENSING — FREE FOREVER VS ₹199 LIFETIME PRO
+         ===================================================================== -->
+    <section id="pricing" class="section">
+      <div class="wrap">
+        <div class="section-head section-head--center">
+          <h2>Free forever, or unlock everything once for life.</h2>
+          <p>
+            Every core control action is free. If you want unlimited screens, multi-device sync, custom GIFs, and the interactive Companion Bot, unlock Lifetime PRO once inside Google Play.
+          </p>
+        </div>
+
+        <div class="pricing-pair">
+          <!-- Free -->
+          <article class="tier-box pixel-reveal">
+            <div class="tier-head">
+              <h3>PixelPal Free</h3>
+              <span class="pixel-pill">CORE DECK</span>
+            </div>
+
+            <div class="price-line tabular">
+              <span class="price-figure">&#8377;0</span>
+              <span class="price-note">forever · zero ads</span>
+            </div>
+
+            <ul class="tier-list">
+              <li>
+                <svg class="pixel-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Up to <strong>2 custom screens</strong> (1x1 up to 8x8 grids)</span>
+              </li>
+              <li>
+                <svg class="pixel-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span><strong>All 7 action types</strong> including Macros &amp; Push-to-Talk</span>
+              </li>
+              <li>
+                <svg class="pixel-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span><strong>Tap + Long-Press</strong> dual triggers &amp; all 7 click tunes</span>
+              </li>
+              <li>
+                <svg class="pixel-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Built-in <strong>Retro LED &amp; Standby Clocks</strong> + 4 dark themes</span>
+              </li>
+              <li>
+                <svg class="pixel-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span><strong>1 paired Android device</strong> over local Wi-Fi</span>
+              </li>
+            </ul>
+
+            <a href="#download" class="btn btn--secondary tier-action">
+              <span class="btn-face">Start Free Now</span>
+            </a>
+          </article>
+
+          <!-- Pro -->
+          <article class="tier-box tier-box--pro pixel-reveal">
+            <div class="tier-head">
+              <h3>PixelPal PRO</h3>
+              <span class="pixel-pill pixel-pill--cyan">LIFETIME UNLOCK</span>
+            </div>
+
+            <div class="price-line tabular">
+              <span class="price-figure">&#8377;199</span>
+              <span class="price-note">one-time · no subscriptions</span>
+            </div>
+
+            <ul class="tier-list">
+              <li>
+                <svg class="pixel-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span><strong>Unlimited screens &amp; tabs</strong> for every game, app, and workflow</span>
+              </li>
+              <li>
+                <svg class="pixel-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span><strong>Multi-device simultaneous sync</strong> (phone + tablet connected at once)</span>
+              </li>
+              <li>
+                <svg class="pixel-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span><strong>Interactive Companion Bot</strong> screen with 35+ animated expressions</span>
+              </li>
+              <li>
+                <svg class="pixel-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span><strong>Custom Image &amp; Animated GIF</strong> screens and button backgrounds</span>
+              </li>
+              <li>
+                <svg class="pixel-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span><strong>All 13 curated themes</strong> + automatic PC Pro activation on pair</span>
+              </li>
+            </ul>
+
+            <a
+              href="https://play.google.com/store/apps/details?id=com.pixelpal.android"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn--primary tier-action"
+            >
+              <span class="btn-face">Get on Google Play &amp; Unlock</span>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SCREEN 6: FAQ
+         ===================================================================== -->
+    <section id="faq" class="section">
+      <div class="wrap">
+        <div class="section-head section-head--center">
+          <h2>Questions before you pair?</h2>
+        </div>
+
+        <div class="faq-stack">
+          <details class="faq-row">
+            <summary>
+              <span>Does PixelPal work offline without an internet connection?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-body">
+              Yes. PixelPal talks directly between your phone and Windows PC over your local Wi-Fi router. Even if your internet goes down, your Stream Deck grids, macros, and clocks continue running at full speed.
+            </div>
+          </details>
+
+          <details class="faq-row">
+            <summary>
+              <span>What if my router blocks automatic Wi-Fi discovery?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-body">
+              Open Settings in the Windows app and scan the QR code from your phone, or type your PC's local IP address and 4-digit PIN manually. Make sure Windows Firewall allows PixelPal on Private networks.
+            </div>
+          </details>
+
+          <details class="faq-row">
+            <summary>
+              <span>Do I need to buy PRO separately on Windows and Android?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-body">
+              Never. PRO is a single one-time purchase inside the Android app via Google Play. The moment your Pro-unlocked phone connects to your PC, the Windows companion app unlocks all Pro features automatically.
+            </div>
+          </details>
+
+          <details class="faq-row">
+            <summary>
+              <span>Can I connect both my phone and an Android tablet at the same time?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-body">
+              Yes—with PixelPal PRO you can connect multiple Android phones and tablets simultaneously to the same PC, such as keeping an 8x8 editing deck on your tablet while your phone runs the Companion Bot.
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SCREEN 7: DOWNLOAD FINALE WITH WAVING 3D MASCOT & QR CODE
+         ===================================================================== -->
+    <section id="download" class="section">
+      <div class="wrap">
+        <div class="finale-stage pixel-reveal">
+          <div class="finale-mascot">
+            <img src="assets/mascot.png" alt="PixelPal mascot waving goodbye" width="176" height="216" />
+          </div>
+
+          <div class="finale-copy">
+            <h2>Put PixelPal on your desk today.</h2>
+            <p>
+              Install the Windows companion host first, then scan the QR code or tap Google Play to link your Android device in seconds.
+            </p>
+
+            <div class="finale-buttons">
+              <a
+                href="https://github.com/leo-devstudio/PixelPal-releases/releases/latest/download/PixelPal-Setup-v1.0.11.exe"
+                class="btn btn--primary btn--lg"
+              >
+                <span class="btn-face">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M3 5.3v6.05h7.25V4.25L3 5.3zm0 13.4 7.25 1.05v-7.1H3v6.05zm8.15 1.18L21 21.3v-8.65h-9.85v7.23zm0-15.76v7.23H21V2.7l-9.85 1.42z"></path>
+                  </svg>
+                  <span>Download for Windows</span>
+                  <span class="btn-tag tabular">v1.0.11 · .exe</span>
+                </span>
+              </a>
+
+              <a
+                href="https://play.google.com/store/apps/details?id=com.pixelpal.android"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn--secondary btn--lg"
+              >
+                <span class="btn-face">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M3.61 1.814 13.793 12 3.61 22.186a1.1 1.1 0 0 1-.61-.986V2.8c0-.424.24-.803.61-.986zm10.89 10.893 2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.198 2.807 1.626a1.1 1.1 0 0 1 0 1.93l-2.808 1.626L15.206 12l2.492-2.491zM5.864 2.658l10.937 6.333-2.302 2.302-8.635-8.635z"></path>
+                  </svg>
+                  <span>Get on Google Play</span>
+                </span>
+              </a>
+            </div>
+
+            <div class="finale-req tabular">
+              Windows 10 / 11 (64-bit) · Android 8.0+ · Local Wi-Fi
+            </div>
+          </div>
+
+          <div class="finale-qr-box">
+            <div class="finale-qr-img">
+              <img src="assets/playstore-qr.svg" alt="QR code to download PixelPal on Google Play" width="120" height="120" />
+            </div>
+            <div class="finale-qr-label">SCAN FOR ANDROID</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <div class="footer-left">
+        <img src="assets/logo.png" alt="" width="26" height="26" />
+        <span>&copy; 2026 PixelPal · Built for tactile desks.</span>
+      </div>
+
+      <ul class="footer-nav">
+        <li>
+          <a href="https://github.com/leo-devstudio/PixelPal-releases" target="_blank" rel="noopener noreferrer">
+            GitHub Releases
+          </a>
+        </li>
+        <li>
+          <a href="https://play.google.com/store/apps/details?id=com.pixelpal.android" target="_blank" rel="noopener noreferrer">
+            Google Play
+          </a>
+        </li>
+        <li>
+          <a href="https://leo-devstudio.github.io/pixelpal-privacy-policy/" target="_blank" rel="noopener noreferrer">
+            Privacy Policy
+          </a>
+        </li>
+        <li>
+          <a href="mailto:leolagardo.devstudio@gmail.com">
+            Email Support
+          </a>
+        </li>
+      </ul>
+    </div>
+  </footer>
+
+  <!-- Accessible QR Modal -->
+  <div
+    id="qr-modal"
+    class="modal-overlay"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="qr-dialog-title"
+    hidden
+  >
+    <div class="modal-box">
+      <div class="modal-header-row">
+        <h3 id="qr-dialog-title">Scan for Google Play</h3>
+        <button type="button" id="close-qr-btn" class="icon-control" aria-label="Close QR dialog">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <p>Point your Android camera at the code to install the PixelPal mobile companion.</p>
+
+      <div class="modal-qr-card">
+        <img src="assets/playstore-qr.svg" alt="Google Play QR code for PixelPal" width="160" height="160" />
+      </div>
+
+      <a
+        href="https://play.google.com/store/apps/details?id=com.pixelpal.android"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn btn--primary"
+        style="width: 100%;"
+      >
+        <span class="btn-face">Open Google Play Store</span>
+      </a>
+    </div>
+  </div>
+
+  <script src="js/audio.js" defer></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>
